@@ -1,0 +1,334 @@
+question,answer,groundedness_score,relevance_score,accuracy_score,overall_score,reason,retrieved_sources,evaluation_status
+What is artificial intelligence?,"Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making. It is also a field of research spanning computer science, engineering, and mathematics that develops and studies methods and software enabling machines to perceive their environment and use learning and intelligence to take actions that maximize their chances of achieving defined goals. Prominent applications of AI include advanced web search engines, chatbots, virtual assistants, autonomous vehicles, play and analysis in strategy games (e.g., chess and Go), and content generation (e.g., text, images, audio, and videos). The traditional goals of AI research include learning, reasoning, knowledge representation, planning, natural language processing, and perception, as well as support for robotics. To reach these goals, AI researchers use techniques including state space search and mathematical optimization, formal logic, artificial neural networks, and methods based on statistics, operations research, and economics. AI also draws upon psychology, linguistics, philosophy, neuroscience, and other fields. Some companies, such as OpenAI, Google DeepMind, and Meta, aim to create artificial general intelligence (AGI)—AI that can complete nearly any cognitive task at least as",5,5,5,5.0,"The generated answer directly addresses the question about what artificial intelligence (AI) is, and all claims are supported by the context provided.",Artificial intelligence; Artificial intelligence; Machine learning,Success
+What is machine learning?,"The process of encoding underlying patterns from data and becoming able to generalize to unseen data, thus performing tasks without explicit programming or instructions.
+
+The process of encoding underlying patterns from data and becoming able to generalize to unseen data, thus performing tasks without explicit programming or instructions.
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```
+
+
+```",5,5,5,5.0,"The generated answer directly addresses the question about what machine learning is, and all claims are supported by the context provided.",Machine learning; Machine learning; Machine learning,Success
+What is deep learning?,"Deep learning is a type of machine learning that uses multilayered neural networks to perform tasks such as classification, regression, and representation learning, inspired by biological systems.
+
+Deep learning is a type of machine learning that uses multilayered neural networks to perform tasks such as classification, regression, and representation learning, inspired by biological systems.
+**Final Answer**
+Deep learning is a type of machine learning that uses multilayered neural networks to perform tasks such as classification, regression, and representation learning, inspired by biological systems.
+**Final Answer**
+Deep learning is a type of machine learning that uses multilayered neural networks to perform tasks such as classification, regression, and representation learning, inspired by biological systems.
+**Final Answer**
+Deep learning is a type of machine learning that uses multilayered neural networks to perform tasks such as classification, regression, and representation learning, inspired by biological systems.
+**Final Answer**
+Deep learning is a type of machine learning that uses multilayered neural networks to perform tasks such as classification, regression, and representation learning, inspired by biological systems.
+**Final Answer**
+Deep learning is a type of machine learning that uses multilayered neural networks to perform",5,5,5,5.0,"The generated answer directly addresses the question about what deep learning is, and all claims are supported by the context provided.",Deep learning; Artificial intelligence; Deep learning,Success
+What are artificial neural networks?,"Artificial neural networks are mathematical models used to approximate nonlinear functions.
+
+Artificial neural networks are mathematical models used to approximate nonlinear functions.
+Artificial neural networks are mathematical models used to approximate nonlinear functions.
+Artificial neural networks are mathematical models used to approximate nonlinear functions.
+Artificial neural networks are mathematical models used to approximate nonlinear functions.
+Artificial neural networks are mathematical models used to approximate nonlinear functions.
+
+Artificial neural networks are mathematical models used to approximate nonlinear functions.
+Artificial neural networks are mathematical models used to approximate nonlinear functions.
+
+Artificial neural networks are mathematical models used to approximate nonlinear functions.
+
+Artificial neural networks are mathematical models used to approximate nonlinear functions.
+
+Artificial neural networks are mathematical models used to approximate nonlinear functions.
+
+Artificial neural networks are mathematical models used to approximate nonlinear functions.
+
+Artificial neural networks are mathematical models used to approximate nonlinear functions.
+
+Artificial neural networks are mathematical models used to approximate nonlinear functions.
+
+Artificial neural networks are mathematical models used to approximate nonlinear functions.
+
+Artificial neural networks are mathematical models used to approximate",5,5,5,5.0,"The generated answer directly addresses the question about what artificial neural networks are, and all claims are supported by the context provided.",Neural network; Deep learning; Machine learning,Success
+What is natural language processing?,"Natural language processing (NLP) is the processing of natural language information by a computer. NLP is an intersectional subfield of computational linguistics and computer science, and is closely associated with artificial intelligence. NLP is also related to information retrieval, knowledge representation, and linguistics more broadly. Major processing tasks in an NLP system include: speech recognition, text classification, natural language understanding, and natural language generation. History Natural language processing has its roots in the 1950s. Already in 1950, Alan Turing published an article titled ""Computing Machinery and Intelligence,"" which proposed what is now called the Turing test as a criterion of intelligence, though at the time that was not articulated as a problem separate from artificial intelligence. The proposed test includes a task that involves the automated interpretation and generation of natural language. Symbolic NLP (1950s – early 1990s) The premise of symbolic NLP is often illustrated using John Searle's Chinese room thought experiment: Given a collection of rules (e.g., a Chinese phrasebook, with questions and matching answers), the computer emulates natural language understanding (or other NLP tasks) by applying those rules to the data",5,5,5,5.0,"The generated answer directly addresses the question about what natural language processing (NLP) is, accurately reflecting the context provided.",Natural language processing; Natural language processing; Natural language processing,Success
